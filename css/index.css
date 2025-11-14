@@ -1,0 +1,216 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+a {
+  text-decoration: none;
+}
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: black;
+}
+.section1 {
+  height: 71px;
+  background-color: aqua;
+}
+.section1 img {
+  height: 100%;
+  width: 100%;
+}
+.section2 {
+  height: 37px;
+  background-color: #f6f6f6;
+  display: flex;
+  gap: 2vw;
+  justify-content: center;
+  align-items: center;
+}
+.section2 img {
+  width: 100px;
+  height: 20px;
+}
+.section3 {
+  height: 60px;
+  background-color: #ed017f;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  font-size: 13px;
+  color: white;
+}
+.section3 img {
+  width: 128px;
+  height: 35px;
+}
+input {
+  width: 495px;
+  height: 35px;
+  border: none;
+  border-top-left-radius: 3px;
+  border-bottom-left-radius: 3px;
+  padding: 1vw;
+  outline: none;
+}
+.search-button {
+  width: 42px;
+  height: 35px;
+  border: none;
+  border-top-right-radius: 3px;
+  border-bottom-right-radius: 3px;
+  color: white;
+  background-color: #fba100;
+}
+.search-cont {
+  display: flex;
+}
+.search-cont2 {
+  display: flex;
+  background-color: #ed017f;
+  color: white;
+  height: 100%;
+  align-items: center;
+  padding: 0 1vw;
+  transition: all 0.5s ease;
+}
+.search-cont2:hover {
+  background-color: white;
+  color: #ed017f;
+  cursor: pointer;
+}
+.search-cont2:hover a {
+  color: #ed017f;
+}
+.search-cont2:hover .fa-question {
+  background-color: #ed017f5d;
+}
+#help-cont {
+  gap: 0.5vw;
+  align-items: center;
+}
+.cart-cont {
+  display: flex;
+  align-items: center;
+  gap: 0.5vw;
+  background-color: #33b27b;
+  padding: 0.6vw 1.4vw;
+  border-radius: 3px;
+  transition: all 0.5s ease;
+}
+.cart-cont:hover {
+  background-color: #31a975;
+  cursor: pointer;
+}
+.section3 div a {
+  color: white;
+}
+.fa-question {
+  background-color: rgba(255, 255, 255, 0.306);
+  padding: 0.5vw;
+  height: 1.8vw;
+  width: 1.8vw;
+  border-radius: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.item-num {
+  color: black;
+  font-weight: 400;
+  font-size: 14px;
+  background-color: white;
+  padding: 1px 5px;
+}
+.section4 {
+  height: 64px;
+  background-color: #94004f;
+  display: flex;
+  align-items: center;
+  font-size: 13px;
+  color: white;
+  overflow-x: scroll;
+}
+.categories {
+  background-color: #94004f;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  padding: 0 2.5vw;
+  text-wrap: nowrap;
+  transition: all 1s ease;
+}
+.categories:hover {
+  background-color: white;
+  color: black;
+  cursor: pointer;
+}
+.section4 div {
+  display: flex;
+  align-items: center;
+  gap: 0.5vw;
+}
+.main-section1 {
+  height: 424px;
+  width: 95%;
+  margin: 1vw auto;
+  display: flex;
+  justify-content: space-between;
+}
+.main-banner {
+  height: 100%;
+  width: 65%;
+  background-color: #fba100;
+}
+.grid-banners {
+  height: 100%;
+  width: 33%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-content: space-between;
+}
+.main-banner img {
+  height: 100%;
+  width: 100%;
+}
+.grid-banners img {
+  height: 49%;
+  width: 49%;
+}
+.help-dropdown {
+  height: 260px;
+  width: 200px;
+  background-color: white;
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  opacity: 0;
+}
+.hover-div .help-dropdown a {
+  color: black;
+  flex-grow: 1;
+  background-color: white;
+  padding: 0.5vw 1vw;
+  font-weight: 400;
+  font-size: 12px;
+  transition: all 0.5s ease;
+}
+.hover-div .help-dropdown a:hover {
+  background-color: lightgrey;
+  color: #ed017f;
+}
+.hover-div {
+  height: 100%;
+}
+.hover-div:hover .help-dropdown {
+  animation: slide 0.3s linear forwards;
+}
+@keyframes slide {
+  0% {
+    transform: translateY(-10%);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
