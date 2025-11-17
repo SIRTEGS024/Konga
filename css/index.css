@@ -216,3 +216,11 @@ input {
     transform: translateX(0);
   }
 }
+header{
+  position: fixed;
+  top: 0;
+  width: 100%;
+}
+main{
+  margin-top:246px;
+}
