@@ -17,6 +17,8 @@ body {
 .section1 img {
   height: 100%;
   width: 100%;
+  object-fit: cover;
+  object-position: left center;
 }
 .section2 {
   height: 37px;
@@ -25,6 +27,19 @@ body {
   gap: 2vw;
   justify-content: center;
   align-items: center;
+}
+.section2-small-screen {
+  height: 37px;
+  background-color: white;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 1vw;
+  color: rgba(0, 0, 0, 0.607);
+  display: none;
+}
+.shop-cart {
+  display: flex;
+  gap: 1.3vw;
 }
 .section2 img {
   width: 100px;
@@ -44,7 +59,7 @@ body {
   height: 35px;
 }
 input {
-  width: 495px;
+  width: 30vw;
   height: 35px;
   border: none;
   border-top-left-radius: 3px;
@@ -216,11 +231,56 @@ input {
     transform: translateX(0);
   }
 }
-header{
+header {
   position: fixed;
   top: 0;
   width: 100%;
 }
-main{
-  margin-top:246px;
+main {
+  margin-top: 246px;
+}
+
+/* media queries */
+@media screen and (max-width: 1024px) {
+  .tab-none {
+    display: none;
+  }
+  .section2 {
+    display: none;
+  }
+  .section2-small-screen {
+    display: flex;
+  }
+  .main-section1{
+    flex-direction: column;
+    align-items: center;
+  }
+  .main-section1 div{
+    width: 100%;
+  }
+  .grid-banners{
+    flex-wrap: nowrap;
+    gap: 1vw;
+    padding: 1vw 0;
+  }
+}
+@media screen and (max-width: 768px) {
+  .phone-hide {
+    display: none;
+  }
+  .section3 {
+    width: 100vw;
+    background-color: white;
+  }
+  .input-div {
+    width: 100%;
+    padding: 0 1vw;
+  }
+  input {
+    width: 100%;
+    background-color: lightgray;
+  }
+  .fa-magnifying-glass {
+    color: red;
+  }
 }
