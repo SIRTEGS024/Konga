@@ -30,6 +30,7 @@ body {
 }
 .section2-small-screen {
   height: 37px;
+  width: 100%;
   background-color: white;
   justify-content: space-between;
   align-items: center;
@@ -269,7 +270,7 @@ main {
     display: none;
   }
   .section3 {
-    width: 100vw;
+    width: 100%;
     background-color: white;
   }
   .input-div {
